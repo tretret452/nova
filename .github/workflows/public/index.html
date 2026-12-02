@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Store</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/" data-brand>NOVA</a>
+  <nav class="nav"><a href="#products">Software</a><a href="/download.html">Download</a><a href="/order.html">My order</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Featured">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <video id="heroVideo" muted loop playsinline autoplay preload="auto" hidden aria-hidden="true"></video>
+  <div class="frame-static"></div><div class="frame"></div>
+  <div class="hero-inner">
+    <span class="live"><i></i>Instant delivery</span>
+    <h1>Pay once. Get your license key instantly.</h1>
+    <p class="sub">Choose a product, pay with bKash, and receive your license key and download link right away.</p>
+    <div class="hero-cta"><a class="btn" href="#products">Browse products</a></div>
+  </div>
+  <div class="hero-ctl">
+    <button class="ctl" id="btnPlay" aria-label="Pause background"></button>
+    <button class="ctl" id="btnMute" aria-label="Unmute video" disabled></button>
+  </div>
+</section>
+
+<main class="wrap section" id="products">
+  <h2>Products</h2>
+  <div class="toolbar"><input class="input" id="q" type="search" placeholder="Search products" aria-label="Search products"></div>
+  <div class="products" id="grid"></div>
+</main>
+<footer class="site-foot"><div class="wrap">&copy; <span data-brand>NOVA</span>. Payments are checked before keys are issued.</div></footer>
+
+<div class="overlay" id="overlay" hidden><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<script src="/common.js"></script>
+<script src="/index.js"></script>
+</body>
+</html>

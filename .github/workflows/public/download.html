@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/" data-brand>NOVA</a>
+  <nav class="nav"><a href="/">Store</a><a href="/order.html">My order</a></nav>
+</div></header>
+<main class="page"><div class="panel">
+  <h1>Download your software</h1>
+  <p class="hint" style="margin-bottom:1rem">Enter the license key you received after payment.</p>
+  <form class="stack" id="kf" novalidate>
+    <div class="field"><label for="key">License key</label><input class="input" id="key" placeholder="XXXXX-XXXXX-XXXXX-XXXXX" autocomplete="off" style="text-transform:uppercase"></div>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn" type="submit">Check key</button>
+  </form>
+  <div class="stack" id="ok" hidden style="margin-top:1.2rem">
+    <p><span class="pill active">Key valid</span></p>
+    <h2 id="pn" style="font-size:1.4rem"></h2>
+    <a class="btn" id="dl" href="#">Download now</a>
+    <p class="hint">Keep your license key private. Each key can be activated on a limited number of devices.</p>
+  </div>
+</div></main>
+<script src="/common.js"></script>
+<script src="/download.js"></script>
+</body>
+</html>
